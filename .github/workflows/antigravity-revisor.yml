@@ -36,8 +36,13 @@ jobs:
         run: |
           set -euo pipefail
           export PATH="$HOME/.local/bin:$HOME/.antigravity/bin:$PATH"
+          # O nível gratuito da API não cobre o modelo Pro: usa o Flash mais recente disponível.
+          agy models | tee modelos.txt
+          MODELO=$(grep -oiE '[a-z0-9.-]*flash[a-z0-9.-]*' modelos.txt | grep -viE 'lite|image|tts|live' | head -1)
+          echo "Modelo escolhido: ${MODELO}"
+          test -n "$MODELO"
           agy -p "$(cat .github/antigravity/revisor.md)" \
-            --sandbox --output-format json --print-timeout 10m > resultado.json
+            --model "$MODELO" --sandbox --output-format json --print-timeout 10m > resultado.json
           jq -e '.status == "SUCCESS" or .status == null' resultado.json > /dev/null
           jq -r '.response' resultado.json > parecer.md
 
