@@ -18,7 +18,8 @@ ul, ol { padding-left: 22px; margin: 0 0 14px; }
 a { color: var(--verde); }
 .botao { display: inline-block; background: var(--verde); color: #fff; text-decoration: none; font-weight: 600; padding: 12px 22px; border-radius: 6px; margin: 8px 0 10px; }
 .botao:hover { background: var(--verde-escuro); }
-a:focus-visible, .botao:focus-visible { outline: 3px solid #f2b705; outline-offset: 2px; }
+a:focus-visible, .botao:focus-visible { outline: 3px solid #1f2a2a; outline-offset: 2px; }
+header a:focus-visible { outline-color: #ffffff; }
 footer { border-top: 1px solid #dfe6e6; padding: 20px 24px; text-align: center; color: var(--suave); font-size: .9rem; }
 footer p { margin: 4px 0; }
 @media (max-width: 480px) { h1 { font-size: 1.6rem; } main { padding: 28px 18px 44px; } }
