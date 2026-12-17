@@ -23,4 +23,9 @@ header a:focus-visible { outline-color: #ffffff; }
 footer { border-top: 1px solid #dfe6e6; padding: 20px 24px; text-align: center; color: var(--suave); font-size: .9rem; }
 footer p { margin: 4px 0; }
 @media (max-width: 480px) { h1 { font-size: 1.6rem; } main { padding: 28px 18px 44px; } }
-main p, main li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+h3 { font-size: 1.05rem; margin: 22px 0 6px; color: var(--verde); }
+/* Textos longos, em forma de documento: parágrafo com recuo e justificado */
+.documento p, .documento li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.documento p { text-indent: 1.5em; }
+.marca { display: inline-flex; align-items: center; gap: 10px; }
+.marca img { width: 34px; height: 34px; }

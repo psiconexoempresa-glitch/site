@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Símbolo PsicoNexo">
+  <circle cx="40" cy="32" r="14" fill="none" stroke="#9cc9c2" stroke-width="7"/>
+  <path d="M30.5 21.5 A14 14 0 1 0 30.5 42.5" fill="none" stroke="#0f5c5c" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="3.5" fill="#0f5c5c"/>
+</svg>
