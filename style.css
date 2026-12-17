@@ -24,8 +24,27 @@ footer { border-top: 1px solid #dfe6e6; padding: 20px 24px; text-align: center; 
 footer p { margin: 4px 0; }
 @media (max-width: 480px) { h1 { font-size: 1.6rem; } main { padding: 28px 18px 44px; } }
 h3 { font-size: 1.05rem; margin: 22px 0 6px; color: var(--verde); }
-/* Textos longos, em forma de documento: parágrafo com recuo e justificado */
-.documento p, .documento li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
-.documento p { text-indent: 1.5em; }
 .marca { display: inline-flex; align-items: center; gap: 10px; }
 .marca img { width: 34px; height: 34px; }
+main.largo { max-width: 1040px; }
+.hero { text-align: center; padding: 16px 0 8px; }
+.hero h1 { font-size: 2.3rem; max-width: 820px; margin: 12px auto 16px; }
+.hero .lead { font-size: 1.12rem; max-width: 760px; margin: 0 auto 20px; color: var(--texto); }
+.hero-simbolo { width: 72px; height: 72px; }
+.acoes { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.botao.secundario { background: #fff; color: var(--verde); border: 2px solid var(--verde); }
+.botao.secundario:hover { background: var(--verde-claro); }
+section { margin-top: 44px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 14px; }
+.cards.tres { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.card { border: 1px solid #dfe6e6; border-radius: 10px; padding: 20px; background: #fff; }
+.card svg { width: 36px; height: 36px; fill: none; stroke: var(--verde); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.card h3 { margin: 10px 0 8px; }
+.card p { margin: 0; font-size: .97rem; }
+.etapas { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 14px; }
+.etapas li { display: flex; gap: 14px; align-items: flex-start; background: var(--verde-claro); border-radius: 10px; padding: 18px; }
+.etapas span { flex: 0 0 36px; height: 36px; border-radius: 50%; background: var(--verde); color: #fff; font-weight: 700; display: grid; place-items: center; }
+.etapas h3 { margin: 4px 0 6px; }
+.etapas p { margin: 0; font-size: .95rem; }
+.chamada { text-align: center; }
+@media (max-width: 480px) { .hero h1 { font-size: 1.7rem; } }
