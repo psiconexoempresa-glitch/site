@@ -28,7 +28,15 @@ jobs:
       - name: Configurar autenticação por chave da API Gemini
         run: |
           mkdir -p ~/.gemini/antigravity-cli
-          echo '{ "modelProvider": "gemini" }' > ~/.gemini/antigravity-cli/settings.json
+          # Só comandos de leitura são pré-aprovados; qualquer outro é negado.
+          cat > ~/.gemini/antigravity-cli/settings.json <<'JSON'
+          {
+            "modelProvider": "gemini",
+            "permissions": {
+              "allow": ["command(ls)", "command(cat)", "command(grep)", "command(find)", "command(head)", "command(wc)"]
+            }
+          }
+          JSON
 
       - name: Revisar páginas (somente leitura, sandbox)
         env:
@@ -44,7 +52,8 @@ jobs:
           agy -p "$(cat .github/antigravity/revisor.md)" \
             --model "$MODELO" --sandbox --output-format json --print-timeout 10m > resultado.json
           jq -e '.status == "SUCCESS" or .status == null' resultado.json > /dev/null
-          jq -r '.response' resultado.json > parecer.md
+          jq -r '.response // empty' resultado.json > parecer.md
+          test -s parecer.md
 
       - name: Publicar parecer no PR
         env:
