@@ -174,7 +174,7 @@ html, body { overflow-x: clip; }
 @media (max-width: 640px) { .etapas.duas { grid-template-columns: 1fr; } }
 details.expande { scroll-margin-top: 96px; scroll-margin-bottom: 24px; }
 /* Planos (sem preço, conforme o Art. 20 do Código de Ética do Psicólogo) */
-.planos { margin-top: 36px; margin-left: calc(50% - min(520px, 50vw - 20px)); margin-right: calc(50% - min(520px, 50vw - 20px)); }
+.planos { margin-top: 36px; }
 .planos-intro { color: var(--suave); max-width: 62ch; }
 .planos-grade { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 18px; align-items: stretch; }
 .plano { display: flex; flex-direction: column; border: 1px solid #dfe6e6; border-radius: 12px; padding: 22px; background: #fff; box-shadow: 0 4px 14px rgba(15, 92, 92, .06); }
@@ -186,3 +186,6 @@ details.expande { scroll-margin-top: 96px; scroll-margin-bottom: 24px; }
 .plano .botao { text-align: center; margin: 0; }
 .plano.destaque { border: 2px solid var(--verde); background: linear-gradient(180deg, var(--verde-claro), #fff 40%); }
 @media (max-width: 860px) { .planos-grade { grid-template-columns: 1fr; } }
+#planos, #solicitar { scroll-margin-top: 90px; }
+main.largo .topo-pagina h1, main.largo .topo-pagina p { max-width: 760px; }
+main.largo .topo-pagina { padding-left: calc(50vw - 50%); padding-right: calc(50vw - 50%); }
