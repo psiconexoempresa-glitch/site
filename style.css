@@ -216,3 +216,5 @@ nav.sumario { align-items: stretch; }
 .plano .selecionar[aria-pressed="true"] { border-style: solid; border-color: var(--verde); background: var(--verde-claro); }
 .plano .selecionar:focus-visible { outline: 3px solid #1f2a2a; outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { .plano { transition: none; } .plano.destaque, .plano:hover { transform: none; } }
+.bloco { transition: border-color .3s ease, box-shadow .3s ease; }
+.bloco.em-foco { border-color: #5fa49a; box-shadow: 0 0 0 3px rgba(95, 164, 154, .25); }

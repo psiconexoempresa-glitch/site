@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Política de Privacidade — PsicoNexo</title>
 <meta name="description" content="Política de privacidade do site e do aplicativo PsicoNexo Backup.">
-<link rel="stylesheet" href="style.css?v=20261219i">
+<link rel="stylesheet" href="style.css?v=20261219j">
 <link rel="icon" href="img/simbolo.svg" type="image/svg+xml">
 </head>
 <body>
@@ -29,15 +29,15 @@
   </section>
   <nav class="sumario" aria-label="Nesta página"><a href="#quem-somos">Quem Somos</a><a href="#site">Site</a><a href="#formulario">Formulário de Contato</a><a href="#backup">Aplicativo PsicoNexo Backup</a><a href="#direitos">Seus Direitos</a><a href="#alteracoes">Alterações</a></nav>
 
-  <section class="bloco revelar">
+  <section class="bloco">
   <h2 id="quem-somos">1. Quem Somos</h2>
   <p>Esta política se aplica ao site psiconexoempresas.com.br e ao aplicativo interno "PsicoNexo Backup", mantidos por Stéfhano Aires de Melo, responsável pela PsicoNexo. Contato: <a href="mailto:psiconexo.empresa@gmail.com">psiconexo.empresa@gmail.com</a>.</p>
   </section>
-  <section class="bloco revelar">
+  <section class="bloco">
   <h2 id="site">2. Site</h2>
   <p>O site é informativo. Ele não usa cookies, ferramentas de análise nem publicidade. Não coletamos dados pessoais de quem apenas visita as páginas. Os únicos dados recebidos são os do formulário de contato, descrito na seção 3. Se você nos escrever por e-mail, usaremos seu endereço e sua mensagem apenas para responder.</p>
   </section>
-  <section class="bloco revelar">
+  <section class="bloco">
   <h2 id="formulario">3. Formulário de Contato</h2>
   <ul>
     <li><strong>Dados coletados:</strong> nome, empresa, cargo, e-mail, telefone, cidade, faixa de colaboradores e data e horário de preferência para a conversa.</li>
@@ -47,7 +47,7 @@
     <li><strong>Restrição:</strong> o formulário não pede nenhuma informação de saúde.</li>
   </ul>
   </section>
-  <section class="bloco revelar">
+  <section class="bloco">
   <h2 id="backup">4. Aplicativo PsicoNexo Backup</h2>
   <p>O PsicoNexo Backup é uma ferramenta interna, usada somente pela própria PsicoNexo, para guardar cópias de segurança cifradas dos seus sistemas no Google Drive da empresa.</p>
   <ul>
@@ -59,11 +59,11 @@
   </ul>
   <p>O uso e a transferência de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de uso limitado.</p>
   </section>
-  <section class="bloco revelar">
+  <section class="bloco">
   <h2 id="direitos">5. Seus Direitos</h2>
   <p>Nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você pode pedir confirmação, acesso, correção ou exclusão dos seus dados pelo e-mail de contato acima.</p>
   </section>
-  <section class="bloco revelar">
+  <section class="bloco">
   <h2 id="alteracoes">6. Alterações</h2>
   <p>Esta política pode ser atualizada. A data no topo indica a versão em vigor.</p>
   </section>
@@ -78,5 +78,6 @@
 </footer>
 <script>(()=>{const els=document.querySelectorAll(".revelar");if(!("IntersectionObserver" in window)){els.forEach(e=>e.classList.add("visivel"));return}const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visivel");io.unobserve(e.target)}}),{threshold:.12});els.forEach(e=>io.observe(e))})();</script>
 <script>(()=>{const h=document.querySelector("header");const f=()=>h&&h.classList.toggle("rolado",scrollY>8);addEventListener("scroll",f,{passive:true});f()})();</script>
+<script>(()=>{const nav=document.querySelector("nav.sumario"),main=document.querySelector("main"),h=document.querySelector("header");if(!nav||!main)return;const calmo=matchMedia("(prefers-reduced-motion: reduce)").matches;const blocos=[...document.querySelectorAll("section.bloco")];const alto=()=>(h?h.offsetHeight:0)+16;const folga=()=>{const u=blocos[blocos.length-1];if(u)main.style.paddingBottom=Math.max(56,innerHeight-alto()-u.offsetHeight-16)+"px"};folga();addEventListener("resize",folga);nav.addEventListener("click",e=>{const a=e.target.closest("a");if(!a)return;const t=document.querySelector(a.getAttribute("href"));const b=t&&t.closest("section.bloco");if(!b)return;e.preventDefault();const r=b.getBoundingClientRect();if(!(r.top>=alto()-1&&r.bottom<=innerHeight))scrollTo({top:scrollY+r.top-alto(),behavior:calmo?"auto":"smooth"});blocos.forEach(x=>x.classList.toggle("em-foco",x===b));history.replaceState(null,"",a.getAttribute("href"))})})();</script>
 </body>
 </html>
