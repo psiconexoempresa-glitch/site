@@ -170,3 +170,5 @@ details.valor.expande { display: block; }
 .hero-larga { padding-top: 44px; padding-bottom: 44px; }
 .papeis { text-align: center; max-width: 720px; margin: -6px auto 18px; color: var(--suave); }
 html, body { overflow-x: clip; }
+.etapas.duas { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 640px) { .etapas.duas { grid-template-columns: 1fr; } }
