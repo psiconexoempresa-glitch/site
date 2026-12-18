@@ -225,3 +225,5 @@ main > h2::before, section > h2::before, .secao-titulo::before { content: ""; di
 section > h2::before { margin: 0 auto 14px; }
 section.bloco > h2 { color: var(--verde); font-size: 1.3rem; letter-spacing: 0; }
 section.bloco > h2::before { display: none; }
+/* Títulos de seção sem o traço acima */
+main > h2::before, section > h2::before, .secao-titulo::before { display: none; }
