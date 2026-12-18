@@ -168,3 +168,4 @@ details.valor.expande { display: block; }
 .cultura details.card.expande .abrir::after { content: "Ler mais +"; font-size: .92rem; }
 .cultura details.card.expande[open] .abrir::after { content: "Fechar −"; }
 .hero-larga { padding-top: 44px; padding-bottom: 44px; }
+.papeis { text-align: center; max-width: 720px; margin: -6px auto 18px; color: var(--suave); }
