@@ -172,3 +172,4 @@ details.valor.expande { display: block; }
 html, body { overflow-x: clip; }
 .etapas.duas { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 640px) { .etapas.duas { grid-template-columns: 1fr; } }
+details.expande { scroll-margin-top: 96px; scroll-margin-bottom: 24px; }
