@@ -218,3 +218,14 @@ nav.sumario { align-items: stretch; }
 @media (prefers-reduced-motion: reduce) { .plano { transition: none; } .plano.destaque, .plano:hover { transform: none; } }
 .bloco { transition: border-color .3s ease, box-shadow .3s ease; }
 .bloco.em-foco { border-color: #5fa49a; box-shadow: 0 0 0 3px rgba(95, 164, 154, .25); }
+/* Títulos de seção mais sóbrios: tinta escura, traço fino acima, sem barra arredondada */
+main > h2, section > h2, .secao-titulo { font-size: clamp(1.55rem, 1.1rem + 1.1vw, 2rem); font-weight: 700; letter-spacing: -.02em; line-height: 1.2; color: #0b2f2e; }
+main > h2::after, section > h2::after, .secao-titulo::after { display: none; }
+main > h2::before, section > h2::before, .secao-titulo::before { content: ""; display: block; width: 40px; height: 3px; background: linear-gradient(90deg, var(--verde), #5fa49a); margin: 0 0 14px; }
+section > h2::before { margin: 0 auto 14px; }
+section.bloco > h2 { color: var(--verde); font-size: 1.3rem; letter-spacing: 0; }
+section.bloco > h2::before { display: none; }
+/* Sobre: Cultura e Valores centralizados, em colunas */
+.topicos.cultura, .topicos.valores { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 28px; row-gap: 8px; }
+.topicos.cultura .topico, .topicos.valores .topico { flex-direction: column; align-items: center; text-align: center; gap: 10px; border-bottom: 0; padding: 18px 4px; }
+@media (max-width: 760px) { .topicos.cultura, .topicos.valores { grid-template-columns: 1fr; } }
