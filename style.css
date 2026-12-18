@@ -186,3 +186,4 @@ details.expande { scroll-margin-top: 96px; scroll-margin-bottom: 24px; }
 .plano .botao { text-align: center; margin: 0; }
 .plano.destaque { border: 2px solid var(--verde); background: linear-gradient(180deg, var(--verde-claro), #fff 40%); }
 @media (max-width: 860px) { .planos-grade { grid-template-columns: 1fr; } }
+#planos, #solicitar { scroll-margin-top: 90px; }
