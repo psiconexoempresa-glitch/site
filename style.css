@@ -206,3 +206,13 @@ h2[id], section[id] { scroll-margin-top: 120px; }
 .topo-pagina { padding-left: calc(50vw - 50%); padding-right: calc(50vw - 50%); }
 .topo-pagina h1, .topo-pagina p { max-width: 760px; }
 nav.sumario { align-items: stretch; }
+/* Planos: o destaque segue o mouse e o plano clicado fica selecionado */
+.plano { border: 2px solid #e3ebea; cursor: pointer; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease, background .2s ease; }
+.plano.destaque, .plano:hover { border-color: var(--verde); background: linear-gradient(180deg, var(--verde-claro), #fff 40%); transform: translateY(-4px); box-shadow: 0 12px 28px rgba(15, 92, 92, .16); }
+.planos-grade:hover .plano.destaque:not(:hover) { border-color: #e3ebea; background: #fff; transform: none; box-shadow: 0 4px 14px rgba(15, 92, 92, .06); }
+.plano.destaque .botao, .plano:hover .botao { background: var(--verde); color: #fff; }
+.planos-grade:hover .plano.destaque:not(:hover) .botao { background: #fff; color: var(--verde); }
+.plano .selecionar { margin: 0 0 10px; padding: 10px 14px; border: 1px dashed #9cc5bf; border-radius: 6px; background: transparent; color: var(--verde); font: inherit; font-weight: 600; font-size: .92rem; cursor: pointer; }
+.plano .selecionar[aria-pressed="true"] { border-style: solid; border-color: var(--verde); background: var(--verde-claro); }
+.plano .selecionar:focus-visible { outline: 3px solid #1f2a2a; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .plano { transition: none; } .plano.destaque, .plano:hover { transform: none; } }
