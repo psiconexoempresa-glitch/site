@@ -227,3 +227,14 @@ section.bloco > h2 { color: var(--verde); font-size: 1.3rem; letter-spacing: 0; 
 section.bloco > h2::before { display: none; }
 /* Títulos de seção sem o traço acima */
 main > h2::before, section > h2::before, .secao-titulo::before { display: none; }
+/* Logo da direita proporcional à altura do topo de cada página */
+.topo-pagina::after { width: auto; height: calc(60% + 120px); aspect-ratio: 1 / 1; }
+@media (max-width: 700px) { .topo-pagina::after { height: 130px; width: 130px; } }
+/* Sobre e Privacidade: logo grande sem encostar no texto (sempre 40 px livres depois da linha mais longa) */
+@media (min-width: 701px) {
+  main.documento .topo-pagina::after { right: max(32px, calc((100vw - 712px) / 2 - 360px)); height: clamp(0px, min(calc(60% + 120px), calc((100vw - 712px) / 2 - max(32px, calc((100vw - 712px) / 2 - 360px)) - 40px)), 400px); }
+}
+/* Sobre: logo um pouco maior, podendo passar um pouco da borda direita, ainda sem encostar no texto */
+@media (min-width: 701px) {
+  main.sobre .topo-pagina::after { right: max(0px, calc((100vw - 712px) / 2 - 450px)); height: clamp(0px, min(calc(60% + 120px), calc((100vw - 712px) / 2 - max(0px, calc((100vw - 712px) / 2 - 450px)) - 28px)), 400px); }
+}
