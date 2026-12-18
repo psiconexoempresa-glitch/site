@@ -189,3 +189,30 @@ details.expande { scroll-margin-top: 96px; scroll-margin-bottom: 24px; }
 #planos, #solicitar { scroll-margin-top: 90px; }
 main.largo .topo-pagina h1, main.largo .topo-pagina p { max-width: 760px; }
 main.largo .topo-pagina { padding-left: calc(50vw - 50%); padding-right: calc(50vw - 50%); }
+/* Tópicos simples (Cultura, Valores e O Que a NR-1 Exige), no lugar das caixas que abriam ao clicar */
+.topicos { display: grid; grid-template-columns: 1fr; gap: 0; margin-top: 10px; }
+.topicos.valores { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; }
+.topico { display: flex; gap: 16px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid #e3eeec; }
+.topico .ico { flex: 0 0 auto; width: 40px; height: 40px; padding: 8px; border-radius: 10px; background: var(--verde-claro); margin: 0; }
+.topico h3 { margin: 2px 0 4px; font-size: 1.08rem; color: var(--verde); }
+.topico p { margin: 0; }
+@media (max-width: 700px) { .topicos.valores { grid-template-columns: 1fr; } }
+/* Privacidade: atalhos alinhados em grade e títulos que param abaixo do menu fixo */
+.sumario { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.sumario a { display: flex; align-items: center; justify-content: center; text-align: center; }
+@media (max-width: 600px) { .sumario { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2[id], section[id] { scroll-margin-top: 120px; }
+/* Texto do topo alinhado com o conteúdo em todas as páginas */
+.topo-pagina { padding-left: calc(50vw - 50%); padding-right: calc(50vw - 50%); }
+.topo-pagina h1, .topo-pagina p { max-width: 760px; }
+nav.sumario { align-items: stretch; }
+/* Planos: o destaque segue o mouse e o plano clicado fica selecionado */
+.plano { border: 2px solid #e3ebea; cursor: pointer; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease, background .2s ease; }
+.plano.destaque, .plano:hover { border-color: var(--verde); background: linear-gradient(180deg, var(--verde-claro), #fff 40%); transform: translateY(-4px); box-shadow: 0 12px 28px rgba(15, 92, 92, .16); }
+.planos-grade:hover .plano.destaque:not(:hover) { border-color: #e3ebea; background: #fff; transform: none; box-shadow: 0 4px 14px rgba(15, 92, 92, .06); }
+.plano.destaque .botao, .plano:hover .botao { background: var(--verde); color: #fff; }
+.planos-grade:hover .plano.destaque:not(:hover) .botao { background: #fff; color: var(--verde); }
+.plano .selecionar { margin: 0 0 10px; padding: 10px 14px; border: 1px dashed #9cc5bf; border-radius: 6px; background: transparent; color: var(--verde); font: inherit; font-weight: 600; font-size: .92rem; cursor: pointer; }
+.plano .selecionar[aria-pressed="true"] { border-style: solid; border-color: var(--verde); background: var(--verde-claro); }
+.plano .selecionar:focus-visible { outline: 3px solid #1f2a2a; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .plano { transition: none; } .plano.destaque, .plano:hover { transform: none; } }

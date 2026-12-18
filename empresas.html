@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Riscos Psicossociais e NR-1 para Empresas — PsicoNexo</title>
 <meta name="description" content="Como a PsicoNexo apoia empresas na gestão dos riscos psicossociais exigida pela NR-1.">
-<link rel="stylesheet" href="style.css?v=20261219f">
+<link rel="stylesheet" href="style.css?v=20261219i">
 <link rel="icon" href="img/simbolo.svg" type="image/svg+xml">
 </head>
 <body>
@@ -60,6 +60,7 @@
           <li>Relatório para o PGR ou a AEP.</li>
           <li>Reunião de devolutiva com a gestão.</li>
         </ul>
+        <button type="button" class="selecionar" aria-pressed="false">Selecionar Este Plano</button>
         <a class="botao secundario" href="#solicitar">Agendar Conversa Inicial</a>
       </article>
       <article class="plano destaque">
@@ -72,7 +73,8 @@
           <li>Reuniões periódicas de acompanhamento.</li>
           <li>Reavaliação periódica dos riscos.</li>
         </ul>
-        <a class="botao" href="#solicitar">Agendar Conversa Inicial</a>
+        <button type="button" class="selecionar" aria-pressed="false">Selecionar Este Plano</button>
+        <a class="botao secundario" href="#solicitar">Agendar Conversa Inicial</a>
       </article>
       <article class="plano">
         <h3>Gestão Integral</h3>
@@ -83,6 +85,7 @@
           <li>Ergonomia organizacional, com apoio à AEP e à AET junto à equipe de SST.</li>
           <li>Indicadores coletivos, como absenteísmo e rotatividade, sempre agregados.</li>
         </ul>
+        <button type="button" class="selecionar" aria-pressed="false">Selecionar Este Plano</button>
         <a class="botao secundario" href="#solicitar">Agendar Conversa Inicial</a>
       </article>
     </div>
@@ -106,5 +109,6 @@
 <script>(()=>{const els=document.querySelectorAll(".revelar");if(!("IntersectionObserver" in window)){els.forEach(e=>e.classList.add("visivel"));return}const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visivel");io.unobserve(e.target)}}),{threshold:.12});els.forEach(e=>io.observe(e))})();</script>
 <script>(()=>{const h=document.querySelector("header");const f=()=>h&&h.classList.toggle("rolado",scrollY>8);addEventListener("scroll",f,{passive:true});f()})();</script>
 <script>(()=>{const calmo=matchMedia("(prefers-reduced-motion: reduce)").matches;document.querySelectorAll("details.expande").forEach(d=>d.addEventListener("toggle",()=>{const r=d.getBoundingClientRect();if(d.open||r.top<96)setTimeout(()=>d.scrollIntoView({behavior:calmo?"auto":"smooth",block:"nearest"}),60)}))})();</script>
+<script>(()=>{const cs=[...document.querySelectorAll(".plano")];if(!cs.length)return;const sel=c=>cs.forEach(x=>{const on=x===c,b=x.querySelector(".selecionar");x.classList.toggle("destaque",on);if(b){b.setAttribute("aria-pressed",on?"true":"false");b.textContent=on?"Plano Selecionado ✓":"Selecionar Este Plano"}});cs.forEach(c=>c.addEventListener("click",e=>{if(!e.target.closest("a"))sel(c)}));sel(document.querySelector(".plano.destaque")||cs[1])})();</script>
 </body>
 </html>
