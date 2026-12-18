@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Riscos Psicossociais e NR-1 para Empresas — PsicoNexo</title>
 <meta name="description" content="Como a PsicoNexo apoia empresas na gestão dos riscos psicossociais exigida pela NR-1.">
-<link rel="stylesheet" href="style.css?v=20261218q">
+<link rel="stylesheet" href="style.css?v=20261218r">
 <link rel="icon" href="img/simbolo.svg" type="image/svg+xml">
 </head>
 <body>
@@ -22,18 +22,20 @@
   </nav>
 </header>
 <main>
+  <section class="topo-pagina">
   <h1>Riscos Psicossociais e NR-1 para Empresas</h1>
   <p>Desde 26/05/2026, a NR-1 inclui os fatores de risco psicossociais no gerenciamento de riscos ocupacionais. Sobrecarga, metas, jornadas e relações de trabalho passam a fazer parte da gestão da segurança, ao lado dos riscos físicos, químicos e ergonômicos.</p>
+  </section>
 
-  <h2>O Que a Sua Empresa Precisa Ter</h2>
-  <ul>
+  <h2>O Que a NR-1 Exige</h2>
+  <ul class="lista-cartoes revelar">
     <li><strong>Empresas médias e grandes, ou com grau de risco 3 e 4:</strong> os riscos psicossociais entram no inventário e no plano de ação do PGR.</li>
     <li><strong>ME e EPP com grau de risco 1 e 2, dispensadas do PGR:</strong> a Avaliação Ergonômica Preliminar (AEP) registra a gestão desses fatores.</li>
     <li><strong>Na dúvida sobre o enquadramento:</strong> o grau de risco vem do CNAE da empresa. O profissional de segurança do trabalho que atende a empresa ajuda a confirmar.</li>
   </ul>
 
   <h2>Como Funciona o Trabalho</h2>
-  <ol>
+  <ol class="passos revelar">
     <li><strong>Levantamento:</strong> setores, funções, turnos e formas de trabalho.</li>
     <li><strong>Escuta coletiva:</strong> conversas em grupo, com sigilo dos trabalhadores. A empresa não recebe respostas individuais.</li>
     <li><strong>Avaliação:</strong> riscos descritos por setor, com os critérios documentados.</li>
@@ -41,11 +43,9 @@
     <li><strong>Acompanhamento:</strong> retorno para verificar se as ações aconteceram.</li>
   </ol>
 
-  <h2>Para Quem É</h2>
-  <p>Empresas de Barra do Garças, Pontal do Araguaia, Aragarças e região que querem organizar a gestão dos riscos psicossociais com acompanhamento de psicólogo.</p>
 
   <div class="faixa" id="solicitar">
-    <h2>Quer Entender o Que se Aplica à Sua Empresa?</h2>
+    <h2>Agende uma Conversa</h2>
     <p>Solicite uma conversa inicial de 30 minutos, por videochamada, para tirar dúvidas e conhecer as etapas do trabalho.</p>
     <p><a class="botao" href="https://docs.google.com/forms/d/e/1FAIpQLSdTh6gejB3ug9nN_J5QXAJw4L22KWJeualFEfpaSNEmKeTLZQ/viewform">Solicitar Diagnóstico para NR-1</a></p>
     <p class="aviso">Ao enviar o formulário, você concorda com o uso dos dados apenas para responder ao seu contato. Veja a <a href="privacidade.html#formulario">Política de Privacidade</a>.</p>
@@ -55,5 +55,6 @@
   <p>Stéfhano Aires de Melo · Psicólogo · CRP 18/02602 · Barra do Garças-MT</p>
   <p><a href="mailto:psiconexo.empresa@gmail.com">psiconexo.empresa@gmail.com</a> · <a href="privacidade.html">Política de Privacidade</a></p>
 </footer>
+<script>(()=>{const els=document.querySelectorAll(".revelar");if(!("IntersectionObserver" in window)){els.forEach(e=>e.classList.add("visivel"));return}const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visivel");io.unobserve(e.target)}}),{threshold:.12});els.forEach(e=>io.observe(e))})();</script>
 </body>
 </html>

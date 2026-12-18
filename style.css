@@ -85,3 +85,19 @@ section > h2::after { content: ""; display: block; width: 56px; height: 4px; bor
 .frase small { display: block; margin-top: 12px; color: #9cc9c2; font-size: 1rem; font-weight: 400; }
 .etapas li { background: #fff; border: 1px solid #dfe6e6; }
 .faixa-larga + .frase { margin-top: 0; }
+
+/* Páginas internas no estilo da página inicial */
+.topo-pagina { margin: -40px calc(50% - 50vw) 32px; padding: 56px calc(50vw - 50% + 24px) 48px; background: linear-gradient(135deg, #0a4545 0%, #0f5c5c 55%, #2f7f78 100%); color: #e6f0ef; }
+.topo-pagina h1 { color: #fff; font-size: 2.2rem; margin-bottom: 14px; }
+.topo-pagina p { color: #e6f0ef; font-size: 1.08rem; }
+main > h2, .secao-titulo { font-size: 1.45rem; margin-top: 40px; }
+main > h2::after, .secao-titulo::after { content: ""; display: block; width: 48px; height: 4px; border-radius: 2px; background: #5fa49a; margin-top: 8px; }
+.lista-cartoes { list-style: none; padding: 0; display: grid; gap: 14px; }
+.lista-cartoes li { background: #fff; border: 1px solid #dfe6e6; border-left: 4px solid #5fa49a; border-radius: 10px; padding: 14px 18px; margin: 0; transition: transform .25s ease, box-shadow .25s ease; }
+.lista-cartoes li:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(15,92,92,.10); }
+.passos { list-style: none; padding: 0; counter-reset: passo; display: grid; gap: 12px; }
+.passos li { counter-increment: passo; position: relative; background: var(--verde-claro); border-radius: 10px; padding: 14px 18px 14px 64px; margin: 0; }
+.passos li::before { content: counter(passo); position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; border-radius: 50%; background: var(--verde); color: #fff; font-weight: 700; display: grid; place-items: center; }
+.cultura { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 14px; }
+.cultura .card h3 { margin-top: 0; }
+@media (max-width: 480px) { .topo-pagina h1 { font-size: 1.6rem; } }
