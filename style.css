@@ -227,6 +227,11 @@ section.bloco > h2 { color: var(--verde); font-size: 1.3rem; letter-spacing: 0; 
 section.bloco > h2::before { display: none; }
 /* Títulos de seção sem o traço acima */
 main > h2::before, section > h2::before, .secao-titulo::before { display: none; }
-/* Logo antes do título no topo das páginas internas */
-.topo-pagina h1 { display: flex; align-items: center; gap: 16px; }
-.topo-pagina h1::before { content: ""; flex: 0 0 auto; width: 1.25em; height: 1.25em; background: url("img/simbolo-claro.svg") center / contain no-repeat; }
+/* Logo grande na margem esquerda do topo das páginas internas, no mesmo lugar e tamanho em todas;
+   o conteúdo dessas páginas fica um pouco mais à direita para abrir espaço ao logo */
+.topo-pagina::after { display: none; }
+@media (min-width: 1200px) {
+  main.recuo > :not(.topo-pagina):not(.faixa-larga) { margin-left: 56px; }
+  main.recuo .topo-pagina, main.recuo .faixa-larga { padding-left: calc(50vw - 50% + 56px); }
+  main.recuo .topo-pagina::after { display: block; right: auto; left: calc((100vw - 992px) / 2 + 56px - 32px); transform: translate(-100%, -50%); width: clamp(0px, calc((100vw - 992px) / 2 + 8px), 200px); height: clamp(0px, calc((100vw - 992px) / 2 + 8px), 200px); opacity: .22; }
+}
