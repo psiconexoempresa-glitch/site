@@ -300,3 +300,7 @@ main:has(> .frase:last-child) + .rodape { margin-top: 0; }
   .card.servico.aberto h3::after, .valor.nr1.aberto h3::after, .faq-item.aberto h3::after { content: "−"; }
   .card.servico.aberto, .valor.nr1.aberto, .faq-item.aberto { border-color: #b9d6d2; box-shadow: 0 6px 18px rgba(15,92,92,.10); }
 }
+/* SITE-47: título da plataforma como h2 na inicial; foco visível claro sobre fundos escuros */
+.plataforma-destaque > div > h2 { text-align: left; margin: 0 0 10px; font-size: 1.35rem; letter-spacing: 0; color: var(--verde); }
+.plataforma-destaque > div > h2::before, .plataforma-destaque > div > h2::after { display: none; }
+.rodape a:focus-visible, .hero-larga a:focus-visible, .hero-larga .botao:focus-visible, .frase a:focus-visible { outline-color: #ffffff; }
