@@ -289,3 +289,14 @@ main:has(> .frase:last-child) + .rodape { margin-top: 0; }
   .faq-item:focus-visible { outline: 3px solid #1f2a2a; outline-offset: 4px; }
 }
 @media (hover: hover) and (prefers-reduced-motion: reduce) { .faq-item, .faq-item p { transition: none; } }
+/* SITE-47: em telas de toque, serviços, NR-1 e perguntas abrem ao tocar */
+.card.servico.aberto ul, .valor.nr1.aberto p, .faq-item.aberto p { max-height: 400px; opacity: 1; }
+@media (hover: none) {
+  .card.servico, .valor.nr1, .faq-item { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .card.servico ul, .valor.nr1 p, .faq-item p { display: none; }
+  .card.servico.aberto ul, .valor.nr1.aberto p, .faq-item.aberto p { display: block; }
+  .card.servico h3, .valor.nr1 h3, .faq-item h3 { position: relative; padding-right: 30px; }
+  .card.servico h3::after, .valor.nr1 h3::after, .faq-item h3::after { content: "+"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: 24px; height: 24px; border-radius: 50%; background: var(--verde-claro); color: var(--verde); font-weight: 700; display: grid; place-items: center; line-height: 1; }
+  .card.servico.aberto h3::after, .valor.nr1.aberto h3::after, .faq-item.aberto h3::after { content: "−"; }
+  .card.servico.aberto, .valor.nr1.aberto, .faq-item.aberto { border-color: #b9d6d2; box-shadow: 0 6px 18px rgba(15,92,92,.10); }
+}
