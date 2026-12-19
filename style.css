@@ -275,3 +275,17 @@ section.plataforma-destaque > div > h2 { text-align: left; margin: 0 0 10px; fon
 /* SITE-47: sem faixa branca quando a página termina na frase em destaque */
 main:has(> .frase:last-child) { padding-bottom: 0; }
 main:has(> .frase:last-child) + .rodape { margin-top: 0; }
+/* SITE-47: Perguntas Frequentes (abrem ao passar o mouse; abertas em telas de toque) */
+.faq { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 14px; align-items: start; }
+.faq-item { border: 1px solid #dfe6e6; border-left: 4px solid #5fa49a; border-radius: 10px; padding: 16px 18px; background: #fff; }
+.faq-item h3 { margin: 0; font-size: 1.05rem; color: var(--verde); }
+.faq-item p { margin: 10px 0 0; padding-top: 10px; border-top: 1px solid #e3eeec; font-size: .97rem; }
+@media (max-width: 760px) { .faq { grid-template-columns: 1fr; } }
+@media (hover: hover) {
+  .faq-item { transition: box-shadow .25s ease, border-color .25s ease; }
+  .faq-item p { max-height: 0; opacity: 0; overflow: hidden; margin-top: 0; padding-top: 0; border-top-color: transparent; transition: max-height .3s ease, opacity .25s ease, margin .3s ease, padding .3s ease, border-color .3s ease; }
+  .faq-item:hover p, .faq-item:focus-within p { max-height: 240px; opacity: 1; margin-top: 10px; padding-top: 10px; border-top-color: #e3eeec; }
+  .faq-item:hover, .faq-item:focus-within { box-shadow: 0 10px 24px rgba(15,92,92,.12); border-color: #b9d6d2; border-left-color: var(--verde); }
+  .faq-item:focus-visible { outline: 3px solid #1f2a2a; outline-offset: 4px; }
+}
+@media (hover: hover) and (prefers-reduced-motion: reduce) { .faq-item, .faq-item p { transition: none; } }
