@@ -272,3 +272,6 @@ section.plataforma-destaque > div > h2 { text-align: left; margin: 0 0 10px; fon
 @media (max-width: 600px) { .plataforma-destaque { flex-direction: column; gap: 12px; padding: 22px 20px; } }
 .plataforma-destaque.no-inicio { margin-top: 0; background: linear-gradient(135deg, var(--verde-claro), #fff 70%); }
 .plataforma-destaque h3 { margin: 0 0 10px; font-size: 1.35rem; color: var(--verde); }
+/* SITE-47: sem faixa branca quando a página termina na frase em destaque */
+main:has(> .frase:last-child) { padding-bottom: 0; }
+main:has(> .frase:last-child) + .rodape { margin-top: 0; }
