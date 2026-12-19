@@ -310,3 +310,10 @@ main:has(> .frase:last-child) + .rodape { margin-top: 0; }
 .hero .responsavel a { color: #fff; font-weight: 600; }
 .planos > h2 { text-align: center; }
 .planos-intro { text-align: center; margin-left: auto; margin-right: auto; }
+/* SITE-49: aviso de privacidade sob os planos; Base Técnica na página Empresas */
+.aviso-planos { text-align: center; margin: 16px auto 0; max-width: 760px; }
+.base-intro { color: var(--suave); text-align: center; }
+.base-lista li { font-size: .97rem; }
+.base-lista strong { color: var(--verde); }
+.hero .aviso-topo { margin: 10px auto 0; max-width: 760px; font-size: .85rem; color: #e0f0ec; }
+.hero .aviso-topo a { color: #fff; }
