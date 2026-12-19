@@ -247,3 +247,5 @@ main.sobre { --logo: 300px; --ajuste: 2px; }
   .card.servico:focus-visible { outline: 3px solid #1f2a2a; outline-offset: 4px; }
 }
 @media (hover: hover) and (prefers-reduced-motion: reduce) { .card.servico ul { transition: none; } }
+/* SITE-46: links do rodapé maiores e mais fáceis de tocar no celular */
+@media (max-width: 700px) { .rodape p a { display: inline-block; padding: 8px 0; font-size: 1.02rem; } .rodape p { line-height: 1.4; } }
