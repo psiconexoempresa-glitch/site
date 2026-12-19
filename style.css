@@ -249,3 +249,26 @@ main.sobre { --logo: 300px; --ajuste: 2px; }
 @media (hover: hover) and (prefers-reduced-motion: reduce) { .card.servico ul { transition: none; } }
 /* SITE-46: links do rodapé maiores e mais fáceis de tocar no celular */
 @media (max-width: 700px) { .rodape p a { display: inline-block; padding: 8px 0; font-size: 1.02rem; } .rodape p { line-height: 1.4; } }
+/* SITE-47: O Que a NR-1 Exige abre ao passar o mouse (onde há mouse); em telas de toque fica aberto */
+.valor.nr1 > div { flex: 1; }
+.valor.nr1 h3 { margin: 2px 0 0; }
+.valor.nr1 p { margin: 8px 0 0; padding-top: 8px; border-top: 1px solid #e3eeec; font-size: .97rem; }
+.exige { align-items: stretch; }
+@media (hover: hover) {
+  .valor.nr1 { transition: box-shadow .25s ease, border-color .25s ease; }
+  .valor.nr1 p { max-height: 0; opacity: 0; overflow: hidden; margin-top: 0; padding-top: 0; border-top-color: transparent; transition: max-height .3s ease, opacity .25s ease, margin .3s ease, padding .3s ease, border-color .3s ease; }
+  .valor.nr1:hover p, .valor.nr1:focus-within p { max-height: 200px; opacity: 1; margin-top: 8px; padding-top: 8px; border-top-color: #e3eeec; }
+  .valor.nr1:hover, .valor.nr1:focus-within { box-shadow: 0 10px 24px rgba(15,92,92,.12); border-color: #b9d6d2; }
+  .valor.nr1:focus-visible { outline: 3px solid #1f2a2a; outline-offset: 4px; }
+}
+@media (hover: hover) and (prefers-reduced-motion: reduce) { .valor.nr1, .valor.nr1 p { transition: none; } }
+/* SITE-47: destaque da plataforma na página Sobre */
+.plataforma-destaque { display: flex; gap: 20px; align-items: flex-start; margin-top: 40px; padding: 26px 28px; border-radius: 14px; background: linear-gradient(135deg, var(--verde-claro), #fff 70%); border: 2px solid var(--verde); box-shadow: 0 8px 22px rgba(15,92,92,.10); }
+.plataforma-destaque .ico { width: 48px; height: 48px; }
+section.plataforma-destaque > div > h2 { text-align: left; margin: 0 0 10px; font-size: 1.45rem; color: var(--verde); }
+.plataforma-destaque p { margin: 0 0 8px; }
+.plataforma-destaque .acoes { justify-content: flex-start; margin-top: 14px; }
+.plataforma-destaque .botao { margin: 0; }
+@media (max-width: 600px) { .plataforma-destaque { flex-direction: column; gap: 12px; padding: 22px 20px; } }
+.plataforma-destaque.no-inicio { margin-top: 0; background: linear-gradient(135deg, var(--verde-claro), #fff 70%); }
+.plataforma-destaque h3 { margin: 0 0 10px; font-size: 1.35rem; color: var(--verde); }
