@@ -315,3 +315,5 @@ main:has(> .frase:last-child) + .rodape { margin-top: 0; }
 .base-intro { color: var(--suave); text-align: center; }
 .base-lista li { font-size: .97rem; }
 .base-lista strong { color: var(--verde); }
+.hero .aviso-topo { margin: 10px auto 0; max-width: 760px; font-size: .85rem; color: #e0f0ec; }
+.hero .aviso-topo a { color: #fff; }
