@@ -235,3 +235,15 @@ main.sobre { --logo: 300px; --ajuste: 2px; }
   .topo-pagina::after { --s: max(0px, min(var(--logo), calc(100vw - var(--txtR) - 40px))); right: auto; left: calc(var(--txtR) + 56px + var(--ajuste, 0px) - var(--s) * 0.06); width: var(--s); height: var(--s); aspect-ratio: auto; transform: translateY(-50%); }
 }
 @media (max-width: 700px) { .topo-pagina::after { height: 130px; width: 130px; } }
+/* SITE-44: cartões de serviços sempre abertos, sem repetição */
+.cards.servicos { align-items: stretch; }
+.card.servico ul { margin: 12px 0 0; padding: 12px 0 0 18px; border-top: 1px solid #e3eeec; }
+.card.servico li { margin: 0 0 6px; font-size: .95rem; }
+/* SITE-44: fechados; abrem ao passar o mouse ou ao focar pelo teclado (só onde há mouse) */
+@media (hover: hover) {
+  .card.servico ul { max-height: 0; opacity: 0; overflow: hidden; margin-top: 0; padding-top: 0; border-top-color: transparent; transition: max-height .3s ease, opacity .25s ease, margin .3s ease, padding .3s ease, border-color .3s ease; }
+  .card.servico:hover ul, .card.servico:focus-within ul { max-height: 260px; opacity: 1; margin-top: 12px; padding-top: 12px; border-top-color: #e3eeec; }
+  .card.servico:hover, .card.servico:focus-within { box-shadow: 0 10px 24px rgba(15,92,92,.12); border-color: #b9d6d2; }
+  .card.servico:focus-visible { outline: 3px solid #1f2a2a; outline-offset: 4px; }
+}
+@media (hover: hover) and (prefers-reduced-motion: reduce) { .card.servico ul { transition: none; } }
