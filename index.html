@@ -17,12 +17,14 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="PsicoNexo Empresas — Saúde Mental no Trabalho e NR-1">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=20261220l">
+<meta name="theme-color" content="#0a4545">
+<link rel="preload" href="fontes/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=20270101a">
 <link rel="icon" href="img/simbolo.svg" type="image/svg+xml">
 </head>
 <body>
 <header>
-  <a class="marca" href="index.html"><img src="img/simbolo-claro.svg" alt="" width="34" height="34">PsicoNexo Empresas</a>
+  <a class="marca" href="index.html"><img src="img/simbolo.svg" alt="" width="34" height="34">PsicoNexo Empresas</a>
   <nav aria-label="Menu principal">
     <ul>
       <li><a href="index.html" aria-current="page">Início</a></li>
@@ -34,23 +36,38 @@
     </ul>
   </nav>
 </header>
-<main class="largo">
-  <section class="hero hero-larga">
-    <img src="img/simbolo-claro.svg" alt="" width="96" height="96" class="hero-simbolo">
-    <h1>Saúde Mental no Trabalho e Gestão de Riscos Psicossociais para Empresas</h1>
-    <p class="lead">Psicologia Organizacional e do Trabalho para ajudar a sua empresa a identificar, avaliar e acompanhar os riscos psicossociais, como sobrecarga, metas, jornadas e relações, em complemento ao PGR e ao SESMT.</p>
-    <p class="acoes"><a class="botao" href="https://docs.google.com/forms/d/e/1FAIpQLSdTh6gejB3ug9nN_J5QXAJw4L22KWJeualFEfpaSNEmKeTLZQ/viewform">Agendar Conversa Inicial</a> <a class="botao secundario" href="empresas.html">Conhecer o Trabalho</a></p>
-    <p class="aviso-topo">Os dados do formulário são usados apenas para responder ao seu contato. <a href="privacidade.html#formulario">Política de Privacidade</a>.</p>
-    <p class="responsavel">Responsável técnico: <strong>Stéfhano Aires de Melo</strong> · Psicólogo · CRP 18/02602 · Mestre em Ciências da Saúde (UFSCar) · <a href="sobre.html">Conhecer a PsicoNexo</a></p>
+<main>
+  <section class="abertura">
+    <div class="abertura-texto">
+      <h1>Saúde Mental no Trabalho e Gestão de Riscos Psicossociais para Empresas</h1>
+      <p class="lead">Psicologia Organizacional e do Trabalho para ajudar a sua empresa a identificar, avaliar e acompanhar os riscos psicossociais, como sobrecarga, metas, jornadas e relações, em complemento ao PGR e ao SESMT.</p>
+      <p class="acoes"><a class="botao" href="https://docs.google.com/forms/d/e/1FAIpQLSdTh6gejB3ug9nN_J5QXAJw4L22KWJeualFEfpaSNEmKeTLZQ/viewform">Agendar Conversa Inicial</a> <a class="botao claro" href="empresas.html">Conhecer o Trabalho</a></p>
+      <p class="miudo">Os dados do formulário são usados apenas para responder ao seu contato. <a href="privacidade.html#formulario">Política de Privacidade</a>.</p>
+    </div>
+    <div class="mosaico" aria-hidden="true">
+      <img src="img/ilustra/obra.svg" alt="" width="200" height="200">
+      <img src="img/ilustra/saude.svg" alt="" width="200" height="200">
+      <img src="img/ilustra/aneis-coral.svg" alt="" width="200" height="200">
+      <img src="img/ilustra/cozinha.svg" alt="" width="200" height="200">
+      <img src="img/ilustra/anel-verde.svg" alt="" width="200" height="200">
+      <img src="img/ilustra/escritorio.svg" alt="" width="200" height="200">
+      <img src="img/ilustra/loja.svg" alt="" width="200" height="200">
+      <img src="img/ilustra/entrega.svg" alt="" width="200" height="200">
+      <img src="img/ilustra/atendimento.svg" alt="" width="200" height="200">
+      <img src="img/ilustra/campo.svg" alt="" width="200" height="200">
+      <img src="img/ilustra/arco.svg" alt="" width="200" height="200">
+      <img src="img/ilustra/experiente.svg" alt="" width="200" height="200">
+    </div>
   </section>
+  <p class="responsavel">Responsável técnico: <strong>Stéfhano Aires de Melo</strong> · Psicólogo · CRP 18/02602 · Mestre em Ciências da Saúde (UFSCar) · <a href="sobre.html">Conhecer a PsicoNexo</a></p>
 
-  <section class="planos revelar" id="planos">
+  <section class="secao" id="planos">
     <h2>Planos</h2>
-    <p class="planos-intro">Três formas de trabalhar, conforme o momento da sua empresa. Os valores são definidos em proposta, de acordo com o porte e o número de setores. Atendimento presencial e por videochamada.</p>
-    <div class="planos-grade">
-      <article class="plano">
+    <p class="intro">Três formas de trabalhar, conforme o momento da sua empresa. Os valores são definidos em proposta, de acordo com o porte e o número de setores. Atendimento presencial e por videochamada.</p>
+    <div class="planos">
+      <article>
         <h3>Diagnóstico</h3>
-        <p class="plano-para">Para começar a gestão dos riscos psicossociais.</p>
+        <p class="para">Para começar a gestão dos riscos psicossociais.</p>
         <ul>
           <li>Mapeamento de setores, funções e turnos.</li>
           <li>Escuta coletiva dos trabalhadores, com sigilo.</li>
@@ -58,11 +75,11 @@
           <li>Relatório para o PGR ou a AEP.</li>
           <li>Reunião de devolutiva com a gestão.</li>
         </ul>
-        <a class="botao secundario" href="https://docs.google.com/forms/d/e/1FAIpQLSdTh6gejB3ug9nN_J5QXAJw4L22KWJeualFEfpaSNEmKeTLZQ/viewform">Solicitar Proposta</a>
+        <a class="botao" href="https://docs.google.com/forms/d/e/1FAIpQLSdTh6gejB3ug9nN_J5QXAJw4L22KWJeualFEfpaSNEmKeTLZQ/viewform">Solicitar Proposta</a>
       </article>
-      <article class="plano destaque">
+      <article>
         <h3>Gestão Contínua</h3>
-        <p class="plano-para">Para acompanhar as ações ao longo do ano.</p>
+        <p class="para">Para acompanhar as ações ao longo do ano.</p>
         <ul>
           <li>Tudo do plano Diagnóstico.</li>
           <li>Plano de ação definido com a empresa.</li>
@@ -70,45 +87,51 @@
           <li>Reuniões periódicas de acompanhamento.</li>
           <li>Reavaliação periódica dos riscos.</li>
         </ul>
-        <a class="botao secundario" href="https://docs.google.com/forms/d/e/1FAIpQLSdTh6gejB3ug9nN_J5QXAJw4L22KWJeualFEfpaSNEmKeTLZQ/viewform">Solicitar Proposta</a>
+        <a class="botao" href="https://docs.google.com/forms/d/e/1FAIpQLSdTh6gejB3ug9nN_J5QXAJw4L22KWJeualFEfpaSNEmKeTLZQ/viewform">Solicitar Proposta</a>
       </article>
-      <article class="plano">
+      <article>
         <h3>Gestão Integral</h3>
-        <p class="plano-para">Para integrar a saúde mental à gestão da empresa.</p>
+        <p class="para">Para integrar a saúde mental à gestão da empresa.</p>
         <ul>
           <li>Tudo do plano Gestão Contínua.</li>
           <li>Treinamento de lideranças e da CIPA.</li>
           <li>Ergonomia organizacional, com apoio à AEP e à AET junto à equipe de SST.</li>
         </ul>
-        <a class="botao secundario" href="https://docs.google.com/forms/d/e/1FAIpQLSdTh6gejB3ug9nN_J5QXAJw4L22KWJeualFEfpaSNEmKeTLZQ/viewform">Solicitar Proposta</a>
+        <a class="botao" href="https://docs.google.com/forms/d/e/1FAIpQLSdTh6gejB3ug9nN_J5QXAJw4L22KWJeualFEfpaSNEmKeTLZQ/viewform">Solicitar Proposta</a>
       </article>
     </div>
-    <p class="aviso aviso-planos">Ao enviar o formulário, você concorda com o uso dos dados apenas para responder ao seu contato. Veja a <a href="privacidade.html#formulario">Política de Privacidade</a>.</p>
+    <p class="miudo">Ao enviar o formulário, você concorda com o uso dos dados apenas para responder ao seu contato. Veja a <a href="privacidade.html#formulario">Política de Privacidade</a>.</p>
   </section>
 
-  <section class="frase revelar"><p>Cuidar de quem trabalha é parte da gestão da empresa.<small>Riscos psicossociais tratados com método, escuta e acompanhamento.</small></p></section>
-
-  <section class="revelar">
-    <div class="plataforma-destaque no-inicio">
-      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M12 8.2l3 1.3v2.2c0 1.8-1.3 3.2-3 3.7-1.7-.5-3-1.9-3-3.7V9.5z"/></svg>
-      <div>
-        <h2>Plataforma PsicoNexo</h2>
-        <p>Na plataforma, a empresa organiza os critérios, o inventário de riscos psicossociais, o plano de ação e os registros de escuta. Quem classifica os riscos é o responsável técnico da empresa.</p>
-        <p>Ela está em preparação e ainda não recebe dados de clientes. Quando for liberada, o acesso será pela Área do Cliente.</p>
-        <p class="acoes"><a class="botao" href="https://app.psiconexoempresas.com.br/">Área do Cliente</a></p>
-      </div>
+  <section class="frase">
+    <p>Cuidar de quem trabalha é parte da gestão da empresa.<small>Riscos psicossociais tratados com método, escuta e acompanhamento.</small></p>
+    <div class="mosaico dois" aria-hidden="true">
+      <img src="img/ilustra/cozinha-sol.svg" alt="" width="200" height="200">
+      <img src="img/ilustra/escritorio.svg" alt="" width="200" height="200">
+      <img src="img/ilustra/atendimento-verde.svg" alt="" width="200" height="200">
+      <img src="img/ilustra/campo-coral.svg" alt="" width="200" height="200">
     </div>
   </section>
 
-  <section class="revelar" id="perguntas">
+  <section class="secao plataforma">
+    <div>
+      <h2>Plataforma PsicoNexo</h2>
+      <p>Na plataforma, a empresa organiza os critérios, o inventário de riscos psicossociais, o plano de ação e os registros de escuta. Quem classifica os riscos é o responsável técnico da empresa.</p>
+      <p>Ela está em preparação e ainda não recebe dados de clientes. Quando for liberada, o acesso será pela Área do Cliente.</p>
+      <p class="acoes"><a class="botao" href="https://app.psiconexoempresas.com.br/">Área do Cliente</a></p>
+    </div>
+    <div class="tela"><img src="img/plataforma.jpg" alt="Tela da plataforma com uma empresa fictícia: indicadores de participação por campanha" width="1600" height="1058" loading="lazy"></div>
+  </section>
+
+  <section class="secao creme" id="perguntas">
     <h2>Perguntas Frequentes</h2>
-    <div class="faq">
-      <div class="faq-item" tabindex="0"><h3>Minha empresa é obrigada?</h3><p>Desde 26/05/2026, a NR-1 inclui os riscos psicossociais no gerenciamento de riscos ocupacionais. Empresas com PGR registram esses riscos no inventário e no plano de ação; ME e EPP dispensadas do PGR registram na Avaliação Ergonômica Preliminar (AEP).</p></div>
-      <div class="faq-item" tabindex="0"><h3>Quanto tempo leva o diagnóstico?</h3><p>Depende do número de setores e de trabalhadores da empresa. O prazo é informado na proposta, depois da conversa inicial.</p></div>
-      <div class="faq-item" tabindex="0"><h3>Os trabalhadores são identificados?</h3><p>A escuta é coletiva e com sigilo, e a empresa recebe só resultados coletivos, sem nomes. Em grupos com menos de 10 pessoas, a participação não é mostrada. Isso reduz o risco de identificação, mas não é garantia de anonimato.</p></div>
-      <div class="faq-item" tabindex="0"><h3>A PsicoNexo substitui o SESMT ou o técnico de segurança?</h3><p>Não. O trabalho complementa o PGR e o SESMT da empresa, em parceria com a equipe de segurança e saúde no trabalho.</p></div>
-      <div class="faq-item" tabindex="0"><h3>Como é definido o valor?</h3><p>Em proposta, de acordo com o porte da empresa e o número de setores.</p></div>
-      <div class="faq-item" tabindex="0"><h3>O atendimento é presencial ou on-line?</h3><p>Presencial em Barra do Garças (MT), Pontal do Araguaia (MT) e Aragarças (GO). Nas demais localidades, por videochamada.</p></div>
+    <div class="perguntas">
+      <details open><summary><h3>Minha empresa é obrigada?</h3></summary><p>Desde 26/05/2026, a NR-1 inclui os riscos psicossociais no gerenciamento de riscos ocupacionais. Empresas com PGR registram esses riscos no inventário e no plano de ação; ME e EPP dispensadas do PGR registram na Avaliação Ergonômica Preliminar (AEP).</p></details>
+      <details><summary><h3>Quanto tempo leva o diagnóstico?</h3></summary><p>Depende do número de setores e de trabalhadores da empresa. O prazo é informado na proposta, depois da conversa inicial.</p></details>
+      <details><summary><h3>Os trabalhadores são identificados?</h3></summary><p>A escuta é coletiva e com sigilo, e a empresa recebe só resultados coletivos, sem nomes. Em grupos com menos de 10 pessoas, a participação não é mostrada. Isso reduz o risco de identificação, mas não é garantia de anonimato.</p></details>
+      <details><summary><h3>A PsicoNexo substitui o SESMT ou o técnico de segurança?</h3></summary><p>Não. O trabalho complementa o PGR e o SESMT da empresa, em parceria com a equipe de segurança e saúde no trabalho.</p></details>
+      <details><summary><h3>Como é definido o valor?</h3></summary><p>Em proposta, de acordo com o porte da empresa e o número de setores.</p></details>
+      <details><summary><h3>O atendimento é presencial ou on-line?</h3></summary><p>Presencial em Barra do Garças (MT), Pontal do Araguaia (MT) e Aragarças (GO). Nas demais localidades, por videochamada.</p></details>
     </div>
   </section>
 </main>
@@ -120,9 +143,5 @@
   </div>
   <p class="rodape-crp">Stéfhano Aires de Melo · Psicólogo · CRP 18/02602 · Barra do Garças-MT</p>
 </footer>
-<script>(()=>{const els=document.querySelectorAll(".revelar");if(!("IntersectionObserver" in window)){els.forEach(e=>e.classList.add("visivel"));return}const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visivel");io.unobserve(e.target)}}),{threshold:.12});els.forEach(e=>io.observe(e))})();</script>
-<script>(()=>{const h=document.querySelector("header");const f=()=>h&&h.classList.toggle("rolado",scrollY>8);addEventListener("scroll",f,{passive:true});f()})();</script>
-<script>(()=>{const cs=[...document.querySelectorAll(".plano")];if(!cs.length)return;const sel=c=>cs.forEach(x=>x.classList.toggle("destaque",x===c));cs.forEach(c=>c.addEventListener("click",e=>{if(!e.target.closest("a"))sel(c)}));sel(document.querySelector(".plano.destaque")||cs[1])})();</script>
-<script>(()=>{document.querySelectorAll(".card.servico,.valor.nr1,.faq-item").forEach(el=>{el.setAttribute("role","button");el.setAttribute("aria-expanded","false");const t=()=>{const a=el.classList.toggle("aberto");el.setAttribute("aria-expanded",a)};el.addEventListener("click",t);el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();t()}})})})();</script>
 </body>
 </html>
